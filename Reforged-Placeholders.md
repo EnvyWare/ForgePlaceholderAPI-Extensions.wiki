@@ -63,5 +63,6 @@ Placeholders:
  * %reforged_seen_count% - Gets the player's dex seen count
  * %reforged_wl_ratio% - Gets the player's win loss ratio
  * %reforged_wins% - Gets the player's wins
-
+ * %reforged_party_1_is_ub% - Gets if the pokemon is ultrabeast
+ * %reforged_party_1_is_legendary% - Gets if the pokemon is legendary
 
