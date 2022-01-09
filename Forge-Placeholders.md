@@ -1,9 +1,9 @@
 Placeholders:
-* %forge_name% - The player's name
-* %forge_displayname% - The player's displayname (nickname)
-* %forge_health% - The player's health
-* %forge_food% - The player's food level
-* %forge_online% - The online player count
-* %forge_max_online% - The maximum player count
-* %forge_tps% - Server TPS
-* %forge_ping% - Server Ping
+ * %forge_name% - Gets the player's name
+ * %forge_displayname% - Gets the player's displayname
+ * %forge_health% - Gets the player's health
+ * %forge_food% - Gets the player's food
+ * %forge_online% - Gets the number of online players
+ * %forge_max_online% - Gets the maximum number of online players
+ * %forge_tps% - Gets the server's TPS
+ * %forge_ping% - Gets the player's ping
