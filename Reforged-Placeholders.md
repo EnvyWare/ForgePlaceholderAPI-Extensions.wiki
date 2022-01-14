@@ -53,7 +53,7 @@ Placeholders:
  * %reforged_average_level% - Gets the player's party's average level
  * %reforged_balance% - Gets the player's balance
  * %reforged_dex_count% - Gets the player's dex caught count
- * %reforged_dex_percent% - Gets the player's dex completion percentage
+ * %reforged_dex_percentage% - Gets the player's dex completion percentage
  * %reforged_dexsizeall% - Gets the dex size
  * %reforged_dexsize% - Gets the dex size excluding MissingNo
  * %reforged_highest_level% - Gets the player's party's highest level
