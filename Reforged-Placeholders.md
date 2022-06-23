@@ -1,3 +1,5 @@
+**Note** 1.16.5 Reforged Placeholders use `reforged16` and not `reforged`
+
 Placeholders:
  * %reforged_party_slot_1_ability% - Gets the pokemon's ability in the given slot
  * %reforged_party_slot_1_ability% - Gets the pokemon's ability in the given slot
